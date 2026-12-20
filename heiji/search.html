@@ -11,4 +11,4 @@
 const q=document.getElementById('q'),out=document.getElementById('out');
 q.addEventListener('input',()=>{const t=q.value.trim(); if(!t){out.innerHTML='';return;}
 const hits=DATA.filter(d=>(d.h+d.s).includes(t)).slice(0,50);
-out.innerHTML=hits.length?hits.map(d=>'<div class="result"><a href="vol'+d.vi+'.html#'+d.id+'">'+d.h+'（'+d.v+'）</a><br>'+d.s.replaceAll(t,'<mark>'+t+'</mark>').slice(0,180)+'…</div>').join(''):'<p>見つかりませんでした。</p>';});</script></main><footer>底本：『校註日本文学大系 第14巻』（佐伯常麿校註）（<a href="https://dl.ndl.go.jp/pid/1018053">https://dl.ndl.go.jp/pid/1018053</a>）／現代語訳：石川雄児（中沢鷹一 訳）／このサイトは試作版です</footer></body></html>
+out.innerHTML=hits.length?hits.map(d=>'<div class="result"><a href="vol'+d.vi+'.html#'+d.id+'">'+d.h+'（'+d.v+'）</a><br>'+d.s.replaceAll(t,'<mark>'+t+'</mark>').slice(0,180)+'…</div>').join(''):'<p>見つかりませんでした。</p>';});</script></main><footer>底本：『校註日本文学大系 第14巻』（佐伯常麿校註）（<a href="https://dl.ndl.go.jp/pid/1018053">https://dl.ndl.go.jp/pid/1018053</a>）／現代語訳：石川雄児（中沢鷹一 訳）</footer></body></html>
